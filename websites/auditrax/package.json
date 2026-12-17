@@ -1,0 +1,23 @@
+{
+  "name": "auditrax-website",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve@14 out"
+  },
+  "dependencies": {
+    "lucide-react": "1.93.0",
+    "next": "16.5.2",
+    "next-intl": "4.17.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}

@@ -1,21 +1,31 @@
 # Pre-launch website drafts (UAT)
 
-Two static drafts for user acceptance testing on Vercel before any domain is registered.
-No build step: each folder is plain HTML, CSS and JavaScript and can be deployed as is.
+Two drafts for user acceptance testing on Vercel before any domain is registered.
 
 | Folder | What it is |
 | --- | --- |
-| `auditrax/` | AUDITRAX, a software house being set up in Vietnam. English and Vietnamese (EN/VI toggle, or add `?lang=vi` to the URL). |
-| `limitless-path/` | Limitless Path, a clothing and apparel brand. Lookbook, product viewer, kit builder and bag. |
+| `auditrax/` | AUDITRAX, a B2B IT consulting and software house in Ho Chi Minh City. Built from the Figma file "AUDITRAX – Website UI Journey v1" with Next.js 16 and next-intl: 7 pages in English (`/en/...`) and Vietnamese (`/vi/...`), exported as static HTML. |
+| `limitless-path/` | Limitless Path, a clothing and apparel brand. Plain HTML, CSS and JavaScript, no build step. Lookbook, product viewer, kit builder and bag. |
 
 Both sites send `noindex` (meta tag, `X-Robots-Tag` header and `robots.txt`) so search engines don't list a draft.
 
 ## Run locally
 
 ```sh
-cd websites/auditrax        # or websites/limitless-path
-python3 -m http.server 8000 # then open http://localhost:8000
+# AUDITRAX (needs Node.js 20.9 or later)
+cd websites/auditrax
+npm install
+npm run dev            # http://localhost:3000/en/
+npm run build          # static site in out/
+
+# Limitless Path
+cd websites/limitless-path
+python3 -m http.server 8000   # http://localhost:8000
 ```
+
+AUDITRAX settings live in `auditrax/src/site.config.ts`: the site address, contact email, the UAT switch
+(red draft strip and `noindex`), and the company registration (ERC) details, which stay hidden in the footer
+until `registration.issued` is set to `true`. All page text is in `auditrax/messages/en.json` and `vi.json`.
 
 ## UAT links
 
@@ -27,21 +37,28 @@ python3 -m http.server 8000 # then open http://localhost:8000
 
 ## Deploy to Vercel
 
-Each folder is its own Vercel project with no framework and no build command.
-With the Vercel CLI: `cd websites/auditrax && vercel --prod`.
+Each folder is its own Vercel project with the framework preset set to "Other".
+AUDITRAX builds with `npm run build` and serves `out/` (set in `auditrax/vercel.json`);
+Limitless Path has no build step. With the Vercel CLI: `cd websites/auditrax && vercel --prod`.
 
 The current UAT deployments were made without the CLI. Each deployment uploads only a `vercel.json`
-whose build command downloads this repository at a fixed commit from GitHub and serves the site folder
-unchanged. To publish a newer commit that way, change the commit hash in that build command.
+whose build command downloads this repository at a fixed commit from GitHub, then builds (AUDITRAX)
+or serves (Limitless Path) the site folder. To publish a newer commit that way, change the commit hash
+in that build command.
 Simpler long term: install the Vercel GitHub app on this repository so each push deploys on its own.
 
 ## What is placeholder content
 
 ### AUDITRAX
-- No address, email or Zalo yet: the contact section says they appear once the company and domain are registered.
+- Headings, offers, steps, navigation and the Vietnamese strings shown in the Figma file are used word for word.
+  Text the Figma file did not include is draft copy to confirm: the card summaries, the supporting-capability
+  descriptions on the Services page, page intros, the CTA band sentence, and most of the Vietnamese translation
+  (needs a native speaker's review).
+- `hello@auditrax.vn` comes from the Figma file; it will not receive mail until the domain is registered.
 - The contact form validates input but sends nothing. Connect it to an email service or CRM before launch.
-- Service timelines and engagement terms are suggested wording for the founders to confirm.
-- No client names, testimonials or statistics have been invented. Add real ones when they exist.
+- Privacy Policy and Terms of Use are placeholders marked "Draft for legal review".
+- Icons are from the Lucide set, matching the icon names in the Figma components (Database, Shield Check, Users, Zap, Chart).
+- No tracking, analytics or cookie banner, as the journey's guardrails specify.
 
 ### Limitless Path
 - Products, prices, sizes and stock are sample data in `limitless-path/data.js`. Edit that one file to change the catalogue.
@@ -52,10 +69,11 @@ Simpler long term: install the Vercel GitHub app on this repository so each push
 ## UAT checklist
 
 AUDITRAX
-- [ ] Hero trace record plays once and ends with the red "Accepted" seal
-- [ ] EN/VI toggle switches every piece of text, and the choice is remembered on reload
-- [ ] Contact form: empty submit shows errors; valid submit shows the "Request received" seal
-- [ ] Mobile menu opens, links jump to sections and the menu closes
+- [ ] `/` opens the English home page (or Vietnamese if the browser language is Vietnamese)
+- [ ] EN | VI switch keeps you on the same page in the other language
+- [ ] Every page has the header, the "Request consultation" button and the footer with Privacy Policy, Terms of Use and hello@auditrax.vn
+- [ ] Contact form: empty submit shows an error on each required field; the consent box starts unticked; a valid submit shows "Request received"
+- [ ] Mobile menu opens and closes (also with Escape)
 
 Limitless Path
 - [ ] Hero wordmark stretches once on load and fills the width

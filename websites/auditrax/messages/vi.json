@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "siteName": "AUDITRAX",
+    "home": {
+      "title": "AUDITRAX | Hạ tầng vận hành và tài chính tại Việt Nam",
+      "description": "Công ty tư vấn CNTT và phát triển phần mềm B2B tại TP. Hồ Chí Minh. Hệ thống back-end, tích hợp dữ liệu, quy trình back-office và kiểm soát nội bộ."
+    },
+    "services": {
+      "title": "Dịch vụ | AUDITRAX",
+      "description": "Hai trụ cột và các năng lực hỗ trợ: tích hợp dữ liệu, kiểm soát nội bộ, đội ngũ kỹ sư, đánh giá CNTT và chuẩn bị dữ liệu."
+    },
+    "approach": {
+      "title": "Phương pháp | AUDITRAX",
+      "description": "Từ khảo sát đến bàn giao có kiểm soát: cách AUDITRAX triển khai hệ thống và quy trình mà đội ngũ của bạn tự vận hành được."
+    },
+    "about": {
+      "title": "Giới thiệu | AUDITRAX",
+      "description": "AUDITRAX là công ty tư vấn CNTT và phát triển phần mềm B2B tại TP. Hồ Chí Minh, phục vụ nhà quản lý vận hành, lãnh đạo tài chính và điều hành khu vực."
+    },
+    "contact": {
+      "title": "Đăng ký tư vấn | AUDITRAX",
+      "description": "Chia sẻ bối cảnh và ưu tiên của bạn. AUDITRAX sẽ phản hồi qua email để hẹn buổi trao đổi ban đầu."
+    },
+    "privacy": {
+      "title": "Chính sách bảo mật | AUDITRAX",
+      "description": "Cách AUDITRAX xử lý dữ liệu cá nhân gửi qua website này."
+    },
+    "terms": {
+      "title": "Điều khoản sử dụng | AUDITRAX",
+      "description": "Điều khoản sử dụng website AUDITRAX."
+    }
+  },
+  "common": {
+    "skip": "Chuyển đến nội dung",
+    "uat": "Bản nháp UAT v0.2, chưa phát hành công khai",
+    "home": "Trang chủ AUDITRAX",
+    "nav": {
+      "label": "Điều hướng chính",
+      "services": "Dịch vụ",
+      "approach": "Phương pháp",
+      "about": "Giới thiệu",
+      "contact": "Liên hệ"
+    },
+    "lang": {
+      "label": "Ngôn ngữ",
+      "en": "EN",
+      "vi": "VI",
+      "enFull": "English",
+      "viFull": "Tiếng Việt"
+    },
+    "menu": {
+      "open": "Mở menu",
+      "close": "Đóng menu"
+    },
+    "cta": {
+      "short": "Đăng ký tư vấn",
+      "long": "Đăng ký tư vấn",
+      "explore": "Xem dịch vụ"
+    },
+    "location": "AUDITRAX · TP. Hồ Chí Minh, Việt Nam"
+  },
+  "ctaBand": {
+    "title": "Bắt đầu bằng một buổi trao đổi có cấu trúc",
+    "body": "Hãy cho chúng tôi biết hệ thống và quy trình kiểm soát của bạn đang vận hành thế nào. Phạm vi và chi phí sẽ được thảo luận sau buổi trao đổi."
+  },
+  "footer": {
+    "blurb": "Đối tác B2B tại TP. Hồ Chí Minh về dữ liệu vận hành, kiểm soát back-office và triển khai kỹ thuật đáng tin cậy.",
+    "company": "Công ty",
+    "legal": "Pháp lý",
+    "contact": "Liên hệ",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "registration": "Mã số doanh nghiệp {code}, do {issuer} cấp ngày {date}",
+    "rights": "© {year} AUDITRAX. Bảo lưu mọi quyền."
+  },
+  "home": {
+    "eyebrow": "TP. Hồ Chí Minh · Việt Nam",
+    "title": "Hạ tầng vận hành và tài chính minh bạch — kiểm tra được, vận hành được",
+    "lead": "AUDITRAX giúp doanh nghiệp FDI và doanh nghiệp Việt Nam kết nối sản xuất, bán hàng, CRM và tài chính thành dữ liệu vận hành sạch, kèm quy trình và cơ chế kiểm soát đứng vững trước mọi cuộc kiểm tra.",
+    "valueTitle": "Dành cho nhà quản lý vận hành, lãnh đạo tài chính và điều hành khu vực",
+    "valueBody": "Chúng tôi là công ty tư vấn CNTT và phát triển phần mềm B2B, tập trung vào những việc ít hào nhoáng nhưng giữ cho doanh nghiệp vận hành: hệ thống tích hợp, dữ liệu nhất quán và cơ chế quản trị mà kiểm toán viên và hội đồng quản trị có thể tin cậy.",
+    "coreEyebrow": "Hai trụ cột",
+    "coreTitle": "Nền tảng mở rộng vận hành tại thị trường Việt Nam",
+    "supportEyebrow": "Năng lực hỗ trợ",
+    "supportTitle": "Mở rộng đội ngũ khi cần tăng tốc",
+    "methodEyebrow": "Phương pháp triển khai",
+    "methodTitle": "Từ khảo sát đến bàn giao có kiểm soát",
+    "learnMore": "Xem tất cả dịch vụ",
+    "methodMore": "Cách chúng tôi làm việc"
+  },
+  "offers": {
+    "integration": {
+      "title": "Hệ thống Back-end & Tích hợp Dữ liệu",
+      "summary": "Một luồng dữ liệu nhất quán từ sản xuất, bán hàng qua CRM đến tài chính.",
+      "items": ["Kết nối ERP và công cụ vận hành", "Đối soát dữ liệu CRM và tài chính", "Bảng điều khiển vận hành và xuất dữ liệu"]
+    },
+    "controls": {
+      "title": "Quy trình Back-office & Kiểm soát Nội bộ",
+      "summary": "Quy trình đội ngũ của bạn vận hành hằng ngày, với cơ chế kiểm soát đứng vững khi kiểm toán.",
+      "items": ["Thiết kế và hệ thống hóa quy trình", "Ma trận kiểm soát và SOP", "Tài liệu bàn giao cho đội ngũ"]
+    }
+  },
+  "capabilities": {
+    "teams": {
+      "title": "Đội ngũ Kỹ sư Chuyên trách",
+      "tagline": "Triển khai theo nhóm",
+      "body": "Một nhóm nhỏ, ổn định, làm việc theo lộ trình của bạn và báo cáo tiến độ sau mỗi sprint."
+    },
+    "assessment": {
+      "title": "Đánh giá CNTT & Sprint Tự động hóa",
+      "tagline": "Chẩn đoán trọng tâm",
+      "body": "Rà soát ngắn hệ thống và các bước thủ công, sau đó một sprint tự động hóa bước tốn kém nhất."
+    },
+    "data": {
+      "title": "Sẵn sàng Dữ liệu & AI",
+      "tagline": "Bộ dữ liệu được quản trị",
+      "body": "Bộ dữ liệu sạch, có tài liệu và người chịu trách nhiệm rõ ràng, sẵn sàng cho báo cáo và ứng dụng AI."
+    }
+  },
+  "steps": {
+    "discovery": {
+      "title": "Khảo sát & Kiến trúc",
+      "body": "Xác định hệ thống, người chịu trách nhiệm dữ liệu và các lỗ hổng kiểm soát cùng các bên liên quan tại Việt Nam và trong khu vực."
+    },
+    "phase1": {
+      "title": "Triển khai nhanh Giai đoạn 1",
+      "body": "Đưa vào vận hành các luồng tích hợp đầu tiên với các mốc rõ ràng, không lập kế hoạch kéo dài."
+    },
+    "handover": {
+      "title": "Kiểm soát & Bàn giao",
+      "body": "Hoàn thiện tài liệu, giám sát và đào tạo để đội ngũ của bạn làm chủ kết quả."
+    }
+  },
+  "services": {
+    "eyebrow": "Dịch vụ",
+    "title": "Hai trụ cột và các năng lực hỗ trợ",
+    "lead": "Hai trụ cột bao quát cách dữ liệu di chuyển và cách back-office vận hành. Các năng lực hỗ trợ bổ sung nhân lực và tốc độ khi bạn cần.",
+    "coreTitle": "Hai trụ cột",
+    "supportTitle": "Năng lực hỗ trợ"
+  },
+  "approach": {
+    "eyebrow": "Phương pháp",
+    "title": "Từ khảo sát đến bàn giao có kiểm soát",
+    "lead": "Ba giai đoạn, mỗi giai đoạn có điểm kết thúc rõ ràng để bạn kiểm tra trước khi bắt đầu giai đoạn tiếp theo.",
+    "phase": "Giai đoạn {number}"
+  },
+  "about": {
+    "eyebrow": "Giới thiệu",
+    "title": "Dành cho nhà quản lý vận hành, lãnh đạo tài chính và điều hành khu vực",
+    "body": "Chúng tôi là công ty tư vấn CNTT và phát triển phần mềm B2B, tập trung vào những việc ít hào nhoáng nhưng giữ cho doanh nghiệp vận hành: hệ thống tích hợp, dữ liệu nhất quán và cơ chế quản trị mà kiểm toán viên và hội đồng quản trị có thể tin cậy.",
+    "whoLabel": "Khách hàng của chúng tôi",
+    "whoValue": "Doanh nghiệp FDI và doanh nghiệp Việt Nam",
+    "whereLabel": "Địa điểm",
+    "whereValue": "AUDITRAX · TP. Hồ Chí Minh, Việt Nam",
+    "languagesLabel": "Ngôn ngữ làm việc",
+    "languagesValue": "Tiếng Anh và tiếng Việt"
+  },
+  "contact": {
+    "eyebrow": "Liên hệ",
+    "title": "Đăng ký tư vấn",
+    "lead": "Chia sẻ bối cảnh và ưu tiên của bạn. Chúng tôi sẽ phản hồi qua email để hẹn buổi trao đổi ban đầu.",
+    "emailLabel": "Email",
+    "officeLabel": "Văn phòng",
+    "required": "Các trường có dấu * là bắt buộc.",
+    "name": "Họ và tên",
+    "company": "Công ty",
+    "email": "Email công việc",
+    "phone": "Số điện thoại (không bắt buộc)",
+    "interest": "Lĩnh vực quan tâm",
+    "interestPlaceholder": "Chọn một lĩnh vực",
+    "interestOther": "Chưa chắc chắn",
+    "message": "Nội dung",
+    "consent": "Tôi đồng ý cho xử lý dữ liệu cá nhân của mình theo <link>Chính sách bảo mật</link>.",
+    "submit": "Gửi yêu cầu",
+    "uatNote": "Bản nháp UAT: biểu mẫu này chưa gửi đi bất kỳ thông tin nào.",
+    "errors": {
+      "name": "Vui lòng nhập họ và tên.",
+      "company": "Vui lòng nhập tên công ty.",
+      "email": "Vui lòng nhập email công việc, ví dụ ten@congty.vn.",
+      "interest": "Vui lòng chọn lĩnh vực quan tâm.",
+      "message": "Vui lòng mô tả ngắn bối cảnh của bạn, tối thiểu 20 ký tự.",
+      "consent": "Vui lòng đánh dấu đồng ý với Chính sách bảo mật trước khi gửi."
+    },
+    "successTitle": "Đã nhận yêu cầu",
+    "successBody": "Cảm ơn {name}. Đội ngũ của chúng tôi sẽ phản hồi qua email để hẹn buổi trao đổi ban đầu.",
+    "successUat": "Bản nháp UAT: chưa có thông tin nào được gửi. Trên website chính thức, yêu cầu sẽ được gửi đến {email}.",
+    "again": "Gửi yêu cầu khác"
+  },
+  "legal": {
+    "eyebrow": "Pháp lý",
+    "draft": "Bản nháp chờ rà soát pháp lý. Nội dung này chỉ là bản tạm và cần được luật sư kiểm tra trước khi phát hành.",
+    "updated": "Cập nhật lần cuối: {date}",
+    "privacy": {
+      "title": "Chính sách bảo mật",
+      "sections": [
+        {
+          "heading": "Chúng tôi là ai",
+          "body": "Website này do AUDITRAX vận hành, một công ty đang trong quá trình thành lập tại TP. Hồ Chí Minh, Việt Nam. Thông tin đăng ký doanh nghiệp sẽ được công bố tại đây sau khi có Giấy chứng nhận đăng ký doanh nghiệp."
+        },
+        {
+          "heading": "Thông tin chúng tôi thu thập",
+          "body": "Chúng tôi chỉ thu thập thông tin bạn nhập vào biểu mẫu đăng ký tư vấn: họ tên, công ty, email công việc, số điện thoại nếu bạn cung cấp, lĩnh vực quan tâm và nội dung tin nhắn. Website không sử dụng công cụ phân tích, theo dõi quảng cáo hay banner cookie."
+        },
+        {
+          "heading": "Mục đích sử dụng",
+          "body": "Chúng tôi sử dụng thông tin của bạn để phản hồi yêu cầu và sắp xếp buổi trao đổi ban đầu. Chúng tôi không dùng thông tin cho mục đích tiếp thị nếu bạn không yêu cầu và không bán thông tin của bạn."
+        },
+        {
+          "heading": "Thời gian lưu trữ",
+          "body": "Chúng tôi lưu yêu cầu tư vấn trong thời gian cần thiết để phản hồi và trao đổi tiếp, sau đó sẽ xóa."
+        },
+        {
+          "heading": "Quyền của bạn",
+          "body": "Bạn có thể yêu cầu xem, chỉnh sửa hoặc xóa dữ liệu cá nhân, hoặc rút lại sự đồng ý, bất cứ lúc nào bằng cách gửi email đến hello@auditrax.vn."
+        },
+        {
+          "heading": "Liên hệ",
+          "body": "Mọi câu hỏi về chính sách này: hello@auditrax.vn."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Điều khoản sử dụng",
+      "sections": [
+        {
+          "heading": "Về website này",
+          "body": "Website này cung cấp thông tin chung về AUDITRAX và dịch vụ của chúng tôi. Website không bán hàng và không nhận thanh toán."
+        },
+        {
+          "heading": "Không phải đề nghị hay tư vấn",
+          "body": "Nội dung trên website không phải là đề nghị ràng buộc, báo giá hay tư vấn chuyên môn. Phạm vi và chi phí được thống nhất bằng văn bản sau buổi tư vấn."
+        },
+        {
+          "heading": "Nội dung",
+          "body": "Văn bản, logo và thiết kế trên website thuộc về AUDITRAX trừ khi có ghi chú khác. Không sao chép cho mục đích thương mại khi chưa được cho phép."
+        },
+        {
+          "heading": "Liên kết đến website khác",
+          "body": "Chúng tôi không chịu trách nhiệm về nội dung của các website được liên kết."
+        },
+        {
+          "heading": "Luật áp dụng",
+          "body": "Các điều khoản này được điều chỉnh theo pháp luật Việt Nam."
+        },
+        {
+          "heading": "Liên hệ",
+          "body": "Mọi câu hỏi về các điều khoản này: hello@auditrax.vn."
+        }
+      ]
+    }
+  }
+}

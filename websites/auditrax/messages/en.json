@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "siteName": "AUDITRAX",
+    "home": {
+      "title": "AUDITRAX | Operational and financial infrastructure in Vietnam",
+      "description": "B2B IT consulting and software house in Ho Chi Minh City. Back-end systems and data integration, back-office process and internal controls."
+    },
+    "services": {
+      "title": "Services | AUDITRAX",
+      "description": "Core offers and supporting capabilities: data integration, internal controls, engineering teams, IT assessment and data readiness."
+    },
+    "approach": {
+      "title": "Approach | AUDITRAX",
+      "description": "From discovery to controlled handover: how AUDITRAX delivers systems and controls your teams can own."
+    },
+    "about": {
+      "title": "About | AUDITRAX",
+      "description": "AUDITRAX is a B2B IT consulting and software house in Ho Chi Minh City for operators, finance leaders and regional executives."
+    },
+    "contact": {
+      "title": "Request a consultation | AUDITRAX",
+      "description": "Share your context and priorities. AUDITRAX replies by email to schedule a discovery call."
+    },
+    "privacy": {
+      "title": "Privacy Policy | AUDITRAX",
+      "description": "How AUDITRAX handles personal data sent through this website."
+    },
+    "terms": {
+      "title": "Terms of Use | AUDITRAX",
+      "description": "Terms for using the AUDITRAX website."
+    }
+  },
+  "common": {
+    "skip": "Skip to content",
+    "uat": "UAT draft v0.2, not for public release",
+    "home": "AUDITRAX home",
+    "nav": {
+      "label": "Main",
+      "services": "Services",
+      "approach": "Approach",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "lang": {
+      "label": "Language",
+      "en": "EN",
+      "vi": "VI",
+      "enFull": "English",
+      "viFull": "Tiếng Việt"
+    },
+    "menu": {
+      "open": "Open menu",
+      "close": "Close menu"
+    },
+    "cta": {
+      "short": "Request consultation",
+      "long": "Request a consultation",
+      "explore": "Explore services"
+    },
+    "location": "AUDITRAX · Ho Chi Minh City, Vietnam"
+  },
+  "ctaBand": {
+    "title": "Start with a structured conversation",
+    "body": "Tell us how your systems and controls work today. Scope and pricing are discussed after we talk."
+  },
+  "footer": {
+    "blurb": "B2B partner in Ho Chi Minh City for operational data, back-office controls, and dependable engineering delivery.",
+    "company": "Company",
+    "legal": "Legal",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "registration": "Enterprise code {code}, issued by {issuer} on {date}",
+    "rights": "© {year} AUDITRAX. All rights reserved."
+  },
+  "home": {
+    "eyebrow": "Ho Chi Minh City · Vietnam",
+    "title": "Operational and financial infrastructure you can audit—and rely on",
+    "lead": "AUDITRAX helps foreign-invested and Vietnamese enterprises connect production, sales, CRM, and finance into clean operational data—and back it with workflows and controls that stand up to scrutiny.",
+    "valueTitle": "Built for operators, finance leaders, and regional executives",
+    "valueBody": "We are a B2B IT consulting and software house focused on the unglamorous work that keeps companies running: integrated systems, consistent data, and governance your auditors and boards can trust.",
+    "coreEyebrow": "Core offers",
+    "coreTitle": "Two foundations for scalable operations in Vietnam",
+    "supportEyebrow": "Supporting capabilities",
+    "supportTitle": "Extend your team when pace matters",
+    "methodEyebrow": "Delivery methodology",
+    "methodTitle": "From discovery to controlled handover",
+    "learnMore": "See all services",
+    "methodMore": "How we work"
+  },
+  "offers": {
+    "integration": {
+      "title": "Back-end Systems & Data Integration",
+      "summary": "One consistent flow of data from production and sales through CRM to finance.",
+      "items": ["ERP & ops tool connectivity", "CRM–finance reconciliation", "Operational dashboards & exports"]
+    },
+    "controls": {
+      "title": "Back-office Process & Internal Controls",
+      "summary": "Workflows your teams can run every day, with controls that hold up in an audit.",
+      "items": ["Workflow design & systemization", "Control matrices & SOPs", "Handover documentation for teams"]
+    }
+  },
+  "capabilities": {
+    "teams": {
+      "title": "Dedicated Engineering Teams",
+      "tagline": "Squad-based delivery",
+      "body": "A small, stable squad that works inside your roadmap and reports progress every sprint."
+    },
+    "assessment": {
+      "title": "IT Assessment & Automation Sprints",
+      "tagline": "Focused diagnostics",
+      "body": "A short review of systems and manual steps, then a sprint that automates the most costly one."
+    },
+    "data": {
+      "title": "Data & AI Readiness",
+      "tagline": "Governed datasets",
+      "body": "Clean, documented datasets with clear owners, ready for reporting and AI use cases."
+    }
+  },
+  "steps": {
+    "discovery": {
+      "title": "Discovery & Architecture",
+      "body": "Map systems, data owners, and control gaps with stakeholders in Vietnam and regionally."
+    },
+    "phase1": {
+      "title": "Rapid Phase-1 Delivery",
+      "body": "Ship the first integrated flows with visible milestones—not endless planning."
+    },
+    "handover": {
+      "title": "Controls & Handover",
+      "body": "Embed documentation, monitoring, and training so your teams own the outcome."
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Core offers and supporting capabilities",
+    "lead": "Two core offers cover how your data moves and how your back office runs. Supporting capabilities add people and pace when you need them.",
+    "coreTitle": "Core offers",
+    "supportTitle": "Supporting capabilities"
+  },
+  "approach": {
+    "eyebrow": "Approach",
+    "title": "From discovery to controlled handover",
+    "lead": "Three phases, each with a clear end point you can check before the next one starts.",
+    "phase": "Phase {number}"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Built for operators, finance leaders, and regional executives",
+    "body": "We are a B2B IT consulting and software house focused on the unglamorous work that keeps companies running: integrated systems, consistent data, and governance your auditors and boards can trust.",
+    "whoLabel": "Who we serve",
+    "whoValue": "Foreign-invested and Vietnamese enterprises",
+    "whereLabel": "Where we are",
+    "whereValue": "AUDITRAX · Ho Chi Minh City, Vietnam",
+    "languagesLabel": "Languages we work in",
+    "languagesValue": "English and Vietnamese"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Request a consultation",
+    "lead": "Share your context and priorities. We will respond by email to schedule a discovery call.",
+    "emailLabel": "Email",
+    "officeLabel": "Office",
+    "required": "Fields marked * are required.",
+    "name": "Full name",
+    "company": "Company",
+    "email": "Work email",
+    "phone": "Phone (optional)",
+    "interest": "Area of interest",
+    "interestPlaceholder": "Choose one",
+    "interestOther": "Not sure yet",
+    "message": "Message",
+    "consent": "I agree to the processing of my personal data as described in the <link>Privacy Policy</link>.",
+    "submit": "Submit request",
+    "uatNote": "UAT draft: this form does not send anything yet.",
+    "errors": {
+      "name": "Enter your full name.",
+      "company": "Enter your company name.",
+      "email": "Enter a work email like name@company.com.",
+      "interest": "Choose an area of interest.",
+      "message": "Tell us a little about your context, at least 20 characters.",
+      "consent": "Tick the box to agree to the Privacy Policy before you submit."
+    },
+    "successTitle": "Request received",
+    "successBody": "Thank you, {name}. Our team will reply by email to schedule a discovery call.",
+    "successUat": "UAT draft: nothing was sent. On the live site this request goes to {email}.",
+    "again": "Send another request"
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "draft": "Draft for legal review. This text is a placeholder and must be checked by counsel before launch.",
+    "updated": "Last updated: {date}",
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": [
+        {
+          "heading": "Who we are",
+          "body": "This website is operated by AUDITRAX, a company in formation in Ho Chi Minh City, Vietnam. Registration details will be published here once the enterprise registration certificate is issued."
+        },
+        {
+          "heading": "What we collect",
+          "body": "We only collect the details you enter in the consultation form: your name, company, work email, phone number if you give one, your area of interest and your message. The site uses no analytics, advertising trackers or cookie banner."
+        },
+        {
+          "heading": "Why we use it",
+          "body": "We use your details to reply to your request and arrange a discovery call. We do not use them for marketing unless you ask us to, and we do not sell them."
+        },
+        {
+          "heading": "How long we keep it",
+          "body": "We keep consultation requests for as long as we need them to respond and follow up, and then delete them."
+        },
+        {
+          "heading": "Your rights",
+          "body": "You can ask to see, correct or delete your personal data, or withdraw your consent, at any time by emailing hello@auditrax.vn."
+        },
+        {
+          "heading": "Contact",
+          "body": "Questions about this policy: hello@auditrax.vn."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "sections": [
+        {
+          "heading": "About this website",
+          "body": "This website gives general information about AUDITRAX and its services. It does not sell anything and takes no payments."
+        },
+        {
+          "heading": "No offer or advice",
+          "body": "Nothing on this site is a binding offer, a price quote or professional advice. Scope and pricing are agreed in writing after a consultation."
+        },
+        {
+          "heading": "Content",
+          "body": "Text, logos and design on this site belong to AUDITRAX unless stated otherwise. Do not copy them for commercial use without permission."
+        },
+        {
+          "heading": "Links to other sites",
+          "body": "We are not responsible for the content of websites we link to."
+        },
+        {
+          "heading": "Governing law",
+          "body": "These terms are governed by the laws of Vietnam."
+        },
+        {
+          "heading": "Contact",
+          "body": "Questions about these terms: hello@auditrax.vn."
+        }
+      ]
+    }
+  }
+}
