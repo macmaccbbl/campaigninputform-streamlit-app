@@ -3,3 +3,6 @@ node_modules/
 out/
 next-env.d.ts
 *.tsbuildinfo
+
+# The repository root ignores lib/ (Python template); this site keeps its code there.
+!src/lib/
