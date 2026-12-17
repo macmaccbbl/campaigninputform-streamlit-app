@@ -17,10 +17,23 @@ cd websites/auditrax        # or websites/limitless-path
 python3 -m http.server 8000 # then open http://localhost:8000
 ```
 
+## UAT links
+
+| Site | URL | Vercel project |
+| --- | --- | --- |
+| AUDITRAX | https://auditrax-uat.vercel.app | `auditrax-uat` |
+| Limitless Path, second draft (this folder) | https://limitless-path-v2-uat.vercel.app | `limitless-path-v2-uat` |
+| Limitless Path, first draft (earlier prototype, not in this repo) | https://limitless-path-uat.vercel.app | `limitless-path-uat` |
+
 ## Deploy to Vercel
 
 Each folder is its own Vercel project with no framework and no build command.
 With the Vercel CLI: `cd websites/auditrax && vercel --prod`.
+
+The current UAT deployments were made without the CLI. Each deployment uploads only a `vercel.json`
+whose build command downloads this repository at a fixed commit from GitHub and serves the site folder
+unchanged. To publish a newer commit that way, change the commit hash in that build command.
+Simpler long term: install the Vercel GitHub app on this repository so each push deploys on its own.
 
 ## What is placeholder content
 
